@@ -81,3 +81,8 @@ Their **Render-In-Place** script in the repo has a lot of the same useful option
   <img src="renderinplace_4.png" class="grid-w50 md:grid-w33 xl:grid-w25" />
 {{< /gallery >}} 
 To install the script you need to import MPL's repository first so that they show up in **Reapack**, the repository link can be found on their [Reaper Forum Post](https://forum.cockos.com/showthread.php?t=188335) 
+
+## Smoother Playhead
+One annoyance I've always had with Reaper has been that the playhead tends to be really laggy and jittery during playback, but luckily a reaper user **DSG** has made an extension that replaces the Reaper stock playhead with a new one that is smooth and really customizable as well.
+
+[You can get it from their repo via **ReaPACK** from their forum post](https://forum.cockos.com/showthread.php?p=2960029)
