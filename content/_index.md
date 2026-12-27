@@ -27,6 +27,9 @@ methd="post" target="hidden_iframe" onsubmit="submit=true;">
 </form>
 
 # Contact
+You can email at eetu.suikkanen.music@gmail.com
+<!--
+# Contact
 {{< lead >}}
 You can send me a message through this form, or just [email](mailto:eetu.suikkanen.music@gmail.com) me directly
 {{< /lead >}}
@@ -46,5 +49,4 @@ You can send me a message through this form, or just [email](mailto:eetu.suikkan
 
    <button type="submit" class="!rounded-md bg-primary-600 px-4 py-2 !text-neutral !no-underline hover:!bg-primary-500 dark:bg-primary-800 dark:hover:!bg-primary-700">Send</button>
 </form>
-
-
+-->
